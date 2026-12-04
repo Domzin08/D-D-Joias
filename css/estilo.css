@@ -1,4 +1,8 @@
-#cabecalho a:hover{
+body{
+    background: #40041B;
+}
+
+.cabecalho a:hover{
     color: white;
     background: #A93455; 
     padding: 8px;
@@ -9,7 +13,7 @@
     border-bottom-right-radius: 20px;
 }
 
-#cabecalho{
+.cabecalho{
     color: white;
     padding: 8px;
     background: #5A1F2B; 
@@ -19,7 +23,7 @@
     justify-content: space-between;
 }
 
-#cdiv{
+.cdiv{
     color: white;
     background: #5A1F2B; 
     border: solid 1px #BFA17A; 
@@ -30,9 +34,27 @@
     border-top-right-radius: 20px;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
+    align-items: center;
+    position: relative;
 }
 
-#sobre{
+.cdiv:hover{
+    color: white;
+    transition: 0,3; 
+    background: #55182994; 
+    box-shadow: #ffffff75;
+    border: solid 1px #BFA17A; 
+    display: flex;
+    margin: 30px;
+    padding: 40px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+.sobre{
     color: white;
     background: #5A1F2B; 
     border: solid 1px #BFA17A; 
@@ -49,28 +71,35 @@ a{
     align-items: center;
     padding: 8px;
     text-align: center;
+    text-decoration: none; 
 }
 
-
-body{
-    background: #40041B;
-}
-
-img{
-
+a:hover{
+    color: white;
+    background: #A93455; 
+    padding: 8px;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
-
 }
 
-#texto{
+
+
+img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.texto{
     margin: 30px;
     color: white;
+    display: inline;
 }
 
-#rodape{
+.rodape{
     color: white;
     padding: 5px;
     text-align: right;
@@ -78,10 +107,6 @@ img{
     text-align: center;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
-}
-
-.invisivel{
-    visibility: hidden;
 }
 
 input{
@@ -94,4 +119,24 @@ input{
     border-top-right-radius: 20px;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
+}
+
+input:hover{
+    background: #a93455a8; 
+}
+
+
+.comprar{
+    color: white;
+    background: #5A1F2B;  
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex: 1;
+    display: flex;
+    height: 200px;
 }
