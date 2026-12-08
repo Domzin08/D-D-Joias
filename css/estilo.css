@@ -51,6 +51,8 @@ body{
     border-top-right-radius: 20px;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
+    transition: transform 0.3s ease;
+    transform: translateY(-5px);
 }
 
 
